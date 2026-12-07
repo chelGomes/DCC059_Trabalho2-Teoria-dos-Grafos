@@ -120,9 +120,6 @@ Exemplos:
 ./trabalho instancias/estrela5.txt A guloso -p   # imprime a árvore
 ```
 
-A semente usada é sempre impressa. Para repetir um teste: `-s <semente>`.
-As arestas impressas com `-p` podem ser coladas em <http://csacademy.com/app/graph_editor/>.
-
 ## Formato da instância
 
 O leitor aceita dois formatos (linhas vazias, títulos e quebras de linha do Windows são tolerados):
@@ -170,21 +167,6 @@ Para cada instância em `instancias/`:
 - 10 execuções do GRASP por valor de α (100 iterações);
 - 10 execuções do reativo (300 iterações, blocos de 30).
 
-Cada execução usa uma semente diferente. Os valores de α são exemplos e devem ser ajustados pelo grupo.
+Cada execução usa uma semente diferente. Os valores de α são exemplos e foram ajustadas.
 
-## Testes de verificação
 
-Instâncias pequenas com ótimo conhecido à mão (em `instancias/`):
-
-| Instância | Ótimo (folhas) |
-|-----------|----------------|
-| `estrela5.txt` (K₁,₄) | 4 |
-| `ciclo5.txt` (C₅) | 2 |
-| `k4.txt` (K₄) | 3 |
-| `aranha3.txt` (aranha com 3 pernas) | 3 |
-
-Os três algoritmos encontram o ótimo nessas instâncias, e todas as soluções passam pelo verificador.
-
-## Uso de IA
-
-_(Descrever aqui como a IA foi utilizada no projeto, ou declarar que não foi.)_
