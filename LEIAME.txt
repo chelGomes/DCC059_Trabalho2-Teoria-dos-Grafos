@@ -1,0 +1,29 @@
+TRABALHO 2 - DCC059 Teoria dos Grafos (UFJF)
+Heuristicas para arvore geradora: tema A (maximo de folhas) e tema B (minimo de vertices de ramificacao).
+
+COMPILAR (Linux):
+  make
+
+EXECUTAR:
+  ./trabalho <instancia> <tema A|B> <guloso|grasp|reativo> [opcoes]
+
+  Guloso:               ./trabalho instancias/aleatoria100.txt A guloso
+  Guloso randomizado:   ./trabalho instancias/aleatoria100.txt A grasp -a 0.3 -i 100
+  Guloso reativo:       ./trabalho instancias/aleatoria100.txt A reativo -a 0.1,0.3,0.5 -i 300 -b 30
+
+OPCOES:
+  -a  alpha (grasp: um valor; reativo: lista separada por virgula)
+  -i  numero de iteracoes (padrao: grasp 30, reativo 300)
+  -b  tamanho do bloco do reativo (padrao 30)
+  -s  semente de randomizacao (padrao: data/hora; a semente usada e sempre impressa)
+  -o  arquivo CSV de resultados (padrao: resultados.csv; uma linha por execucao)
+  -p  imprime as arestas da solucao ("u v", colavel em csacademy.com/app/graph_editor)
+
+FORMATO DA INSTANCIA: primeira linha "n m"; depois m linhas "u v" (vertices de 1 a n).
+  (adapte Grafo::lerArquivo se o formato das instancias do tema for outro)
+
+VERIFICADOR: toda execucao roda o verificador (src/Verificador.cpp) na melhor solucao e
+imprime OK/FALHOU; a coluna "verificada" do CSV guarda o resultado.
+
+EXPERIMENTOS: ./rodar_experimentos.sh <A|B> "0.1 0.3 0.5"
+  (10 execucoes por instancia e por alpha; reativo 10 execucoes com os 3 alphas)
