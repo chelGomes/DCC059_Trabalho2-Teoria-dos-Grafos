@@ -169,4 +169,12 @@ Para cada instância em `instancias/`:
 
 Cada execução usa uma semente diferente. Os valores de α são exemplos e foram ajustadas.
 
+## Tecnologias Utilizadas
+
+Linguagem: C++.
+Controle de versão: Git.
+Repositório: GitHub.
+Organização dos resultados: arquivos CSV.
+Documentação: Markdown e LaTeX.
+
 
