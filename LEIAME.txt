@@ -3,6 +3,7 @@ Heuristicas para arvore geradora: tema A (maximo de folhas) e tema B (minimo de 
 
 COMPILAR (Linux):
   make
+  (sem make:  g++ -O2 -std=c++14 -o trabalho src/*.cpp)
 
 EXECUTAR:
   ./trabalho <instancia> <tema A|B> <guloso|grasp|reativo> [opcoes]
@@ -19,8 +20,10 @@ OPCOES:
   -o  arquivo CSV de resultados (padrao: resultados.csv; uma linha por execucao)
   -p  imprime as arestas da solucao ("u v", colavel em csacademy.com/app/graph_editor)
 
-FORMATO DA INSTANCIA: primeira linha "n m"; depois m linhas "u v" (vertices de 1 a n).
-  (adapte Grafo::lerArquivo se o formato das instancias do tema for outro)
+FORMATO DA INSTANCIA (dois formatos aceitos):
+  - benchmark do tema A:  "V: 30", "E: 44", "Edge_Id Vi Vj", depois "e1 1 2", "e2 2 3", ...
+  - simples: primeira linha "n m"; depois m linhas "u v".
+  Vertices de 1 a n (ou de 0 a n-1).
 
 VERIFICADOR: toda execucao roda o verificador (src/Verificador.cpp) na melhor solucao e
 imprime OK/FALHOU; a coluna "verificada" do CSV guarda o resultado.
